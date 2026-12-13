@@ -2,7 +2,7 @@
 // on démarre la session tout en haut du fichier pour pouvoir utiliser $_SESSION
 session_start();
 
-// on inclut le fichier de connexion à la base de données ($bdd)
+// on inclut le fichier de connexion à la base de données 
 include 'inc.connexion.php';
 
 // variables pour garder l'identifiant saisi et afficher un message d'erreur si besoin
@@ -29,8 +29,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         else {
             // requête préparée PDO pour récupérer l'utilisateur selon son identifiant
-            // (adapté : la table s'appelle enseignants et la colonne motdepasse, on la renomme
-            // en mot_de_passe avec AS pour que le reste du code ne change pas)
             $requete = $bdd->prepare(
                 'SELECT id, identifiant, motdepasse AS mot_de_passe, role
                  FROM enseignants
@@ -40,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             // on exécute la requête en passant l'identifiant
             $requete->execute(array($identifiant));
 
-            // on récupère la ligne trouvée (ou false si aucun compte ne correspond)
+            // on récupère la ligne trouvée
             $utilisateur = $requete->fetch();
 
             // on ferme le curseur comme vu dans les exemples du cours
@@ -65,7 +63,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-// --- partie affichage : on reprend le design de Wassim (header/footer + classes CSS) ---
 $pageTitle = 'Connexion - Mini CVTIC';
 $breadcrumb = 'Connexion';
 require_once 'includes/header.php';

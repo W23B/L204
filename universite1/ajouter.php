@@ -2,13 +2,13 @@
 // on démarre la session en tout début de page
 session_start();
 
-// vérification d'accès : il faut être connecté et avoir le rôle "administrateur"
+// vérification d'accès il faut être connecté et avoir le rôle "administrateur"
 if (!isset($_SESSION['identifiant']) || !isset($_SESSION['role']) || $_SESSION['role'] !== 'administrateur') {
     // Si ce n'est pas un administrateur connecté, on bloque l'accès
     die("Accès réservé aux administrateurs.");
 }
 
-// connexion à la base de données ($bdd)
+// connexion à la base de données 
 include 'inc.connexion.php';
 
 $code = '';
@@ -32,14 +32,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($code === '' || $nom === '' || $credits === '') {
             $erreur = "Veuillez remplir tous les champs (code, nom et crédits).";
         }
-        // vérification des longueurs maximales (cohérentes avec VARCHAR(20) et VARCHAR(255))
+        // vérification des longueurs maximales
         elseif (mb_strlen($code, 'UTF-8') > 20) {
             $erreur = "Le code du cours ne doit pas dépasser 20 caractères.";
         }
         elseif (mb_strlen($nom, 'UTF-8') > 255) {
             $erreur = "Le nom du cours ne doit pas dépasser 255 caractères.";
         }
-        // vérification que les crédits sont un nombre entier positif ou nul (0 autorisé)
+        // vérification que les crédits sont un nombre entier positif ou nul
         elseif (!ctype_digit($credits)) {
             $erreur = "Le nombre de crédits doit être un entier positif ou nul.";
         }
@@ -72,7 +72,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-// --- partie affichage : on reprend le design de Wassim (header/footer + classes CSS) ---
 $pageTitle = 'Ajouter un cours - Mini CVTIC';
 $breadcrumb = 'Ajouter un nouveau cours';
 require_once 'includes/header.php';
