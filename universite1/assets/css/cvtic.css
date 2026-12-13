@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Charte graphique officielle CVTIC - Campus Virtuel TIC (Moodle Unilim)
+   Charte graphique semblable au site universitaire fait avec l'aide de gemini pour reproduire un rendu similaire
    ========================================================================== */
 
 :root {
@@ -54,7 +54,7 @@ a:hover {
     padding: 0 24px;
 }
 
-/* --- Barre de navigation unique orange CVTIC --- */
+/* --- navbar --- */
 .cvtic-navbar {
     background-color: var(--cvtic-orange);
     color: #ffffff;
@@ -116,7 +116,7 @@ a:hover {
     font-weight: 600;
 }
 
-/* --- Zone utilisateur à droite de la barre orange --- */
+/* --- zone compte etc a droite du navbar --- */
 .user-status {
     display: flex;
     align-items: center;
@@ -150,7 +150,7 @@ a:hover {
     background-color: #fff3ed;
 }
 
-/* --- Contenu principal --- */
+/* --- contenu principal --- */
 main.main-content {
     flex: 1;
     padding: 32px 0 48px;
@@ -173,7 +173,7 @@ main.main-content {
     font-size: 0.95rem;
 }
 
-/* --- Blocs de contenu style CVTIC --- */
+/* --- blocs de contenu --- */
 .cvtic-block {
     background: #ffffff;
     border: 1px solid var(--cvtic-border);
@@ -189,7 +189,7 @@ main.main-content {
     margin-bottom: 16px;
 }
 
-/* --- Grandes tuiles d'accès rapide (#f3f5f9 + icônes orange) --- */
+/* --- tuiles d'accès rapide --- */
 .quick-tiles-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -231,7 +231,7 @@ main.main-content {
     color: var(--cvtic-orange);
 }
 
-/* --- Grille "Mes cours / Vue d'ensemble des cours" --- */
+/* --- grille "mes cours / vue d'ensemble des cours" --- */
 .ue-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
@@ -330,7 +330,7 @@ main.main-content {
     color: var(--cvtic-muted);
 }
 
-/* --- Badges de rôles --- */
+/* --- badges de rôles --- */
 .role-badge {
     font-size: 0.72rem;
     font-weight: 700;
@@ -350,7 +350,7 @@ main.main-content {
     color: #ffffff;
 }
 
-/* --- Formulaires et Boutons CVTIC --- */
+/* --- formulaires et boutons --- */
 .form-group {
     margin-bottom: 16px;
 }
@@ -437,7 +437,7 @@ main.main-content {
     width: 100%;
 }
 
-/* --- Tableaux --- */
+/* --- tableaux --- */
 .table-responsive {
     overflow-x: auto;
 }
@@ -465,7 +465,7 @@ main.main-content {
     background-color: var(--cvtic-orange-soft);
 }
 
-/* --- Messages d'alerte --- */
+/* --- messages d'alerte --- */
 .alert {
     padding: 12px 16px;
     border-radius: var(--radius-btn);
@@ -486,7 +486,7 @@ main.main-content {
     color: #155724;
 }
 
-/* --- Boîte de connexion centrée --- */
+/* --- login box centrée --- */
 .login-wrapper {
     max-width: 420px;
     margin: 28px auto;
@@ -501,7 +501,7 @@ main.main-content {
     max-width: 680px;
 }
 
-/* --- Pied de page léger --- */
+/* --- footer --- */
 .site-footer {
     background-color: #f8f9fa;
     border-top: 1px solid var(--cvtic-border);
