@@ -73,7 +73,7 @@ if (isset($_GET['recherche'])) {
     }
 }
 
-// --- Début de l'affichage avec ton design CVTIC ---
+// --- partie liée au design du site ---
 $pageTitle = 'Recherche de cours - Mini CVTIC';
 $breadcrumb = 'Rechercher un cours';
 require_once 'includes/header.php';
