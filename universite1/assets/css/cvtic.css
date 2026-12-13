@@ -1,0 +1,520 @@
+/* ==========================================================================
+   Charte graphique officielle CVTIC - Campus Virtuel TIC (Moodle Unilim)
+   ========================================================================== */
+
+:root {
+    --cvtic-orange: #eb5c1a;
+    --cvtic-orange-hover: #d34d10;
+    --cvtic-orange-soft: #fff4ef;
+    --cvtic-tile-bg: #f3f5f9;
+    --cvtic-tile-hover: #eaeef5;
+    --cvtic-bg: #ffffff;
+    --cvtic-border: #dee2e6;
+    --cvtic-text: #1d2125;
+    --cvtic-muted: #6a737b;
+    --cvtic-danger: #ca3120;
+    --cvtic-danger-bg: #fbeaea;
+    --cvtic-success: #2b7a3d;
+    --cvtic-success-bg: #ebf7ee;
+    --radius-card: 10px;
+    --radius-btn: 6px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--cvtic-bg);
+    color: var(--cvtic-text);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-size: 0.95rem;
+}
+
+a {
+    color: var(--cvtic-orange);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--cvtic-orange-hover);
+    text-decoration: underline;
+}
+
+.container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* --- Barre de navigation unique orange CVTIC --- */
+.cvtic-navbar {
+    background-color: var(--cvtic-orange);
+    color: #ffffff;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.cvtic-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none !important;
+    color: #ffffff;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-list a {
+    display: block;
+    color: rgba(255, 255, 255, 0.88);
+    padding: 8px 12px;
+    font-size: 0.94rem;
+    font-weight: 400;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.nav-list a:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+}
+
+.nav-list a.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* --- Zone utilisateur à droite de la barre orange --- */
+.user-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.88rem;
+    color: #ffffff;
+}
+
+.user-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.16);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.btn-nav-white {
+    background-color: #ffffff;
+    color: var(--cvtic-orange) !important;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    text-decoration: none !important;
+    transition: background-color 0.15s ease;
+}
+
+.btn-nav-white:hover {
+    background-color: #fff3ed;
+}
+
+/* --- Contenu principal --- */
+main.main-content {
+    flex: 1;
+    padding: 32px 0 48px;
+}
+
+.page-header-box {
+    margin-bottom: 24px;
+}
+
+.page-header-box h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--cvtic-text);
+    margin-bottom: 4px;
+    letter-spacing: -0.3px;
+}
+
+.page-header-box p {
+    color: var(--cvtic-muted);
+    font-size: 0.95rem;
+}
+
+/* --- Blocs de contenu style CVTIC --- */
+.cvtic-block {
+    background: #ffffff;
+    border: 1px solid var(--cvtic-border);
+    border-radius: var(--radius-card);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.cvtic-block h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--cvtic-text);
+    margin-bottom: 16px;
+}
+
+/* --- Grandes tuiles d'accès rapide (#f3f5f9 + icônes orange) --- */
+.quick-tiles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-bottom: 26px;
+}
+
+.quick-tile {
+    background-color: var(--cvtic-tile-bg);
+    border-radius: 12px;
+    padding: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    text-align: center;
+    text-decoration: none !important;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.quick-tile:hover {
+    background-color: var(--cvtic-tile-hover);
+    transform: translateY(-2px);
+}
+
+.quick-tile-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cvtic-orange);
+}
+
+.quick-tile-label {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--cvtic-orange);
+}
+
+/* --- Grille "Mes cours / Vue d'ensemble des cours" --- */
+.ue-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 20px;
+}
+
+.ue-card {
+    background: #ffffff;
+    border: 1px solid var(--cvtic-border);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.ue-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.ue-banner {
+    height: 112px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    position: relative;
+    background:
+        repeating-linear-gradient(60deg, rgba(255,255,255,0.07) 0 12px, transparent 12px 24px),
+        linear-gradient(135deg, #d94e14 0%, #f06d24 100%);
+}
+
+.ue-card:nth-child(2n) .ue-banner {
+    background:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.08) 0 14px, transparent 14px 28px),
+        linear-gradient(135deg, #e08b14 0%, #f5a623 100%);
+}
+
+.ue-card:nth-child(3n) .ue-banner {
+    background:
+        radial-gradient(circle at 80% 25%, rgba(56, 189, 248, 0.35) 0 36px, transparent 37px),
+        linear-gradient(135deg, #0b2545 0%, #134074 100%);
+}
+
+.ue-card:nth-child(4n) .ue-banner {
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255,255,255,0.2) 0 32px, transparent 33px),
+        linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+}
+
+.ue-card:nth-child(5n) .ue-banner {
+    background:
+        linear-gradient(135deg, #b85d19 0%, #d97724 100%);
+}
+
+.ue-code {
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.ue-credits {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.28);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.ue-body {
+    padding: 15px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ue-title {
+    font-size: 0.96rem;
+    font-weight: 500;
+    color: var(--cvtic-orange);
+    line-height: 1.4;
+}
+
+.ue-subtitle {
+    font-size: 0.83rem;
+    color: var(--cvtic-muted);
+}
+
+/* --- Badges de rôles --- */
+.role-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.role-administrateur {
+    background-color: #ffffff;
+    color: var(--cvtic-orange);
+}
+
+.role-utilisateur {
+    background-color: rgba(0, 0, 0, 0.25);
+    color: #ffffff;
+}
+
+/* --- Formulaires et Boutons CVTIC --- */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: var(--cvtic-text);
+}
+
+.form-control {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ced4da;
+    border-radius: var(--radius-btn);
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: var(--cvtic-text);
+    background-color: #ffffff;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--cvtic-orange);
+    box-shadow: 0 0 0 3px rgba(235, 92, 26, 0.2);
+}
+
+.search-bar-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-bar-form .form-control {
+    flex: 1;
+    min-width: 240px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-btn);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none !important;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary {
+    background-color: var(--cvtic-orange);
+    border-color: var(--cvtic-orange);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--cvtic-orange-hover);
+    border-color: var(--cvtic-orange-hover);
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background-color: #f3f5f9;
+    border-color: #dce1e9;
+    color: var(--cvtic-text);
+}
+
+.btn-secondary:hover {
+    background-color: #e5e9f0;
+    color: var(--cvtic-text);
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 0.83rem;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* --- Tableaux --- */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.cvtic-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.cvtic-table th,
+.cvtic-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--cvtic-border);
+}
+
+.cvtic-table th {
+    background-color: #f8f9fa;
+    font-weight: 700;
+    color: var(--cvtic-text);
+}
+
+.cvtic-table tr:hover {
+    background-color: var(--cvtic-orange-soft);
+}
+
+/* --- Messages d'alerte --- */
+.alert {
+    padding: 12px 16px;
+    border-radius: var(--radius-btn);
+    margin-bottom: 18px;
+    font-size: 0.92rem;
+    border: 1px solid transparent;
+}
+
+.alert-danger {
+    background-color: var(--cvtic-danger-bg);
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-success {
+    background-color: var(--cvtic-success-bg);
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+/* --- Boîte de connexion centrée --- */
+.login-wrapper {
+    max-width: 420px;
+    margin: 28px auto;
+}
+
+.login-wrapper .cvtic-block {
+    padding: 28px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.form-box-narrow {
+    max-width: 680px;
+}
+
+/* --- Pied de page léger --- */
+.site-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid var(--cvtic-border);
+    color: var(--cvtic-muted);
+    padding: 18px 0;
+    font-size: 0.84rem;
+    margin-top: auto;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
